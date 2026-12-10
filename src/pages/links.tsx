@@ -140,6 +140,14 @@ const LINK_CATEGORIES: LinkCategory[] = [
         icon: simOutlineIcon,
         glyphColor: '#ef8a35',
       },
+      {
+        label: {en: 'SMS Verification', zh: '接码平台'},
+        desc: {en: 'hero-sms.com · SMS verification service', zh: 'hero-sms.com · 接码平台'},
+        href: 'https://hero-sms.com/cn?ref=1305510',
+        color: '#6366f1',
+        icon: simOutlineIcon,
+        glyphColor: '#6366f1',
+      },
     ],
   },
   {
