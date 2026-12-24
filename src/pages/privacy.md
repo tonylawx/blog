@@ -7,7 +7,7 @@ slug: privacy
 # Privacy Policy
 
 **Effective Date:** July 31, 2026  
-**Last Updated:** October 20, 2026
+**Last Updated:** December 24, 2026
 
 This Privacy Policy explains how **tonylaw.cc** ("we", "us", or "our"), operated by **Tony Law**, collects, uses, and safeguards information when you visit and browse our website.
 
@@ -37,8 +37,9 @@ We believe in data minimization. When you access and browse tonylaw.cc, we may c
 
 We partner with third-party ad networks, including **Google AdSense**, to display advertisements on our website.
 
-- **Use of Cookies:** Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites across the Internet.
-- **Advertising Cookies:** Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visits to our site and/or other sites on the web.
+- **Advertising data and technologies:** When Google-served ads are requested or displayed, Google and its advertising partners may collect and process information about visits to this site and interactions with ads. This may include page URLs, IP addresses, browser and device information, and online identifiers. They may use cookies, web beacons, IP addresses, or similar technologies to deliver and measure ads, limit repeated impressions, detect invalid activity, and, where enabled and permitted, personalize ads.
+- **Third-party cookies and identifiers:** Third-party vendors, including Google, may place and read cookies on your browser or use web beacons, IP addresses, and other identifiers as a result of ad serving. Google and its partners may use these technologies to serve ads based on visits to this website or other websites.
+- **How Google uses data:** Read [How Google uses data when you use our partners' sites or apps](https://policies.google.com/technologies/partner-sites) for more information about Google's collection and use of information.
 - **Personalized Advertising Opt-Out:** You may opt out of personalized advertising by visiting [Google Ads Settings](https://www.google.com/settings/ads). Alternatively, you can opt out of a third-party vendor's use of cookies for personalized advertising by visiting [aboutads.info](https://www.aboutads.info/choices/).
 
 ---
