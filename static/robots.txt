@@ -1,0 +1,7 @@
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.tonylaw.cc/sitemap.xml
