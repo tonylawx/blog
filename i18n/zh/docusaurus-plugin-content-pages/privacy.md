@@ -7,7 +7,7 @@ slug: privacy
 # 隐私政策
 
 **生效日期：** 2026 年 7 月 31 日  
-**最近更新：** 2026 年 10 月 20 日
+**最近更新：** 2026 年 12 月 24 日
 
 本隐私政策说明 **tonylaw.cc**（以下简称“我们”，由 **Tony Law** 运营）在您访问和浏览本网站时，如何收集、使用与保护您的个人信息。
 
@@ -36,8 +36,9 @@ slug: privacy
 
 本网站接入了第三方广告联盟（包括 **Google AdSense**）以展示广告内容：
 
-- **Cookie 的使用：** 包括 Google 在内的第三方供应商会使用 Cookie，根据用户此前访问本网站或其他网站的记录投放广告。
-- **广告 Cookie：** Google 及其合作伙伴使用广告 Cookie，使他们能够根据用户对本网站和/或互联网其他网站的访问情况投放相关广告。
+- **广告数据与技术：** 在请求或展示 Google 广告时，Google 及其广告合作伙伴可能会收集和处理用户访问本网站及与广告互动的信息，例如页面网址、IP 地址、浏览器和设备信息以及在线标识符。他们可能使用 Cookie、网络信标、IP 地址或类似技术来投放和衡量广告、限制重复展示、检测无效活动，并在相关功能已启用且获准的情况下个性化广告。
+- **第三方 Cookie 与标识符：** 包括 Google 在内的第三方供应商可能会在您的浏览器中设置和读取 Cookie，或因广告投放而使用网络信标、IP 地址及其他标识符。Google 及其合作伙伴可能会根据用户此前访问本网站或其他网站的情况投放广告。
+- **Google 如何使用数据：** 请参阅 [当您使用 Google 合作伙伴的网站或应用时，Google 如何使用数据](https://policies.google.com/technologies/partner-sites)，了解 Google 收集和使用信息的更多说明。
 - **停用个性化广告：** 您可以随时访问 [Google 广告设置 (Google Ads Settings)](https://www.google.com/settings/ads) 停用个性化广告。您也可以通过访问 [aboutads.info](https://www.aboutads.info/choices/) 停用第三方供应商将 Cookie 用于个性化广告的目的。
 
 ---
