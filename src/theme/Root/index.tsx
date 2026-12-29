@@ -1,5 +1,7 @@
 import {useEffect, type ReactNode} from 'react';
 import OriginalRoot from '@theme-original/Root';
+import Head from '@docusaurus/Head';
+import {useLocation} from '@docusaurus/router';
 import {Analytics} from '@vercel/analytics/react';
 import MobileLanguageSwitch from '@site/src/components/MobileLanguageSwitch';
 
@@ -27,6 +29,10 @@ function syncSafariThemeColor(): void {
 // Also keeps Safari's status-bar `theme-color` in sync with Docusaurus
 // `data-theme`, so iOS chrome matches light/dark instead of staying light.
 export default function Root({children}: {children?: ReactNode}): ReactNode {
+  const {pathname} = useLocation();
+  const isAdExcluded = /^\/(?:zh\/)?(?:links|notes)(?:\/|$)/.test(pathname);
+  const isNotesPath = /^\/(?:zh\/)?notes(?:\/|$)/.test(pathname);
+
   useEffect(() => {
     syncSafariThemeColor();
     const observer = new MutationObserver(syncSafariThemeColor);
@@ -39,6 +45,16 @@ export default function Root({children}: {children?: ReactNode}): ReactNode {
 
   return (
     <OriginalRoot>
+      <Head>
+        {!isAdExcluded && (
+          <script
+            async
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9680017244944889"
+            crossOrigin="anonymous"
+          />
+        )}
+        {isNotesPath && <meta name="robots" content="noindex, nofollow" />}
+      </Head>
       {children}
       <MobileLanguageSwitch />
       <Analytics />

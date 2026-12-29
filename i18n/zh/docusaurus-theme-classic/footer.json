@@ -35,9 +35,9 @@
     "message": "GitHub",
     "description": "The label of footer link with label=GitHub linking to https://github.com/tonylawx"
   },
-  "link.item.label.Twitter": {
-    "message": "Twitter",
-    "description": "The label of footer link with label=Twitter linking to https://twitter.com/tonylawx"
+  "link.item.label.X": {
+    "message": "X",
+    "description": "The label of footer link with label=X linking to https://x.com/tonylawdotcc"
   },
   "link.item.label.Threads": {
     "message": "Threads",

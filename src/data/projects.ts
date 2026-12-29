@@ -60,9 +60,9 @@ export const projects: Project[] = [
   {
     name: 'Blog',
     description:
-      'This site — a bilingual Docusaurus blog with local search and Giscus comments.',
+      'This site — a bilingual Docusaurus blog with local search and Remark42 comments.',
     descriptionZh:
-      '本站——基于 Docusaurus 的中英双语博客，支持本地搜索和 Giscus 评论。',
+      '本站——基于 Docusaurus 的中英双语博客，支持本地搜索和 Remark42 评论。',
     tags: ['Docusaurus', 'React', 'MDX'],
     repo: 'https://github.com/tonylawx/blog',
     featured: true,

@@ -1,4 +1,5 @@
 import React, {useCallback, useEffect, useState} from 'react';
+import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -330,6 +331,9 @@ export default function LinksPage(): JSX.Element {
 
   return (
     <Layout title="Links" description={pageText.description}>
+      <Head>
+        <meta name="robots" content="noindex, nofollow" />
+      </Head>
       <main
         style={{
           minHeight: '72vh',
