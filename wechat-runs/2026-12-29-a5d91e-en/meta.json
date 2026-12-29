@@ -1,16 +1,16 @@
 {
-  "title": "A Golden Age for the Living 20261229",
+  "title": "A Golden Age for the Living",
   "english_title": "A Golden Age for the Living",
   "date": "2026-12-29",
   "slug": "2026-12-29-a5d91e-en",
   "locale": "en",
-  "format": "listening",
-  "author": "Tony Law",
+  "format": "source_verbatim",
+  "author": "Satya Nadella",
   "financial_english_editor_applied": true,
-  "spoken_names": true,
-  "listening_source": "agent_file",
+  "spoken_names": false,
+  "listening_source": "user_supplied_original",
   "content_source_url": "https://www.tonylaw.cc/blog/2026-12-29-a5d91e",
   "source_link_policy": "same_article_blog",
-  "footer_policy": "rhino-grey-disclaimer-v1",
-  "digest": "Satya Nadella draws on the Renaissance to argue that AI progress should be judged by real outcomes, human authority, institutions that learn, cross-border cooperation, and whether people living today gain more agency."
+  "footer_policy": "verbatim_source_body",
+  "digest": "I've been reading Ada Palmer's Inventing the Renaissance: The Myth of a Golden Age."
 }
