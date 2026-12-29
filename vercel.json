@@ -44,6 +44,17 @@
       "permanent": true
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "tonylaw.cc"
+        }
+      ],
+      "destination": "https://www.tonylaw.cc/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
