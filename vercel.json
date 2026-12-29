@@ -32,6 +32,27 @@
       "source": "/zh/blog/2026-10-25-f70dba",
       "destination": "/zh/blog/2026-10-25-881255",
       "permanent": true
+    },
+    {
+      "source": "/blog/2026-05-17-abded6",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/zh/blog/2026-05-17-abded6",
+      "destination": "/zh/blog",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "tonylaw.cc"
+        }
+      ],
+      "destination": "https://www.tonylaw.cc/:path*",
+      "permanent": true
     }
   ]
 }

@@ -7,7 +7,7 @@ slug: privacy
 # Privacy Policy
 
 **Effective Date:** July 31, 2026  
-**Last Updated:** December 24, 2026
+**Last Updated:** December 29, 2026
 
 This Privacy Policy explains how **tonylaw.cc** ("we", "us", or "our"), operated by **Tony Law**, collects, uses, and safeguards information when you visit and browse our website.
 
@@ -49,6 +49,7 @@ We partner with third-party ad networks, including **Google AdSense**, to displa
 We use trusted third-party service providers to deliver and operate the website:
 
 - **Hosting & CDN:** [Vercel](https://vercel.com/) (application hosting, edge network, and serverless infrastructure).
+- **Comments System:** Self-hosted [Remark42](https://comments.tonylaw.cc) commenting service. If you sign in with a social provider or leave an anonymous comment, your display name, comment text, and authentication session cookie are processed solely to display and moderate discussions.
 - **Analytics & Performance:** Basic anonymous traffic metrics and analytics (Vercel Web Analytics) to understand readership and improve site performance. We do **not** use session replay, session recording, or keystroke tracking software (such as Hotjar, Microsoft Clarity, FullStory, or LogRocket).
 - **Self-Hosted Assets & Fonts:** Web typography and static assets are served using local and system font stacks or self-hosted assets, avoiding third-party CDN font trackers.
 - **Embedded Content:** External links and embedded widgets (such as GitHub repositories, social media profiles, or financial charts) which may set their own cookies according to their respective privacy policies.

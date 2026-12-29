@@ -15,13 +15,6 @@ const config: Config = {
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', sizes: '180x180', href: '/img/apple-touch-icon.png'}},
   ],
 
-  scripts: [
-    {
-      src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9680017244944889',
-      async: true,
-      crossorigin: 'anonymous',
-    },
-  ],
 
   // Strict broken-link checking — re-enabled for launch now that all
   // navbar/footer/hero-linked pages (/blog, /projects, /about + locale
@@ -78,6 +71,9 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        sitemap: {
+          ignorePatterns: ['/links', '/zh/links', '/notes/**', '/zh/notes/**'],
+        },
       },
     ],
   ],
@@ -125,7 +121,7 @@ const config: Config = {
         // (no baseUrl, no trailing slash), so `^notes` excludes the en stub and
         // `^zh/notes` excludes the zh stub. Blog/pages routes never start with
         // these prefixes, so they remain indexed.
-        ignoreFiles: [/^notes/, /^zh\/notes/],
+        ignoreFiles: [/^notes/, /^zh\/notes/, /^links/, /^zh\/links/],
       },
     ],
   ],
@@ -156,7 +152,6 @@ const config: Config = {
       title: 'Tony Law',
       items: [
         {to: '/blog', label: 'Blog', position: 'left'},
-        {to: '/links', label: 'Links', position: 'left'},
         {to: '/about', label: 'About', position: 'left'},
         {to: '/projects', label: 'Projects', position: 'left'},
         {to: '/blog/archive', label: 'Archive', position: 'left'},
