@@ -1,93 +1,100 @@
 ---
 title: About
-description: About Tony Law — U.S. stock investor, options trader, AI full-stack engineer, and China National Ski Instructor.
+description: About Tony Law. U.S. stock investor, options trader, AI full-stack engineer, and China National Ski Instructor.
 slug: about
 ---
 
 # About me
 
-I'm Tony Law, a U.S. stock investor, options trader, and AI full-stack
-engineer, and a China National Ski Instructor. I focus on
-fintech, cross-border payments, payment gateways, and AI-assisted
-financial tooling. I have built production systems across web, mobile,
-backend APIs, financial product workflows, monitoring, and internal
-platforms.
+I'm Tony Law. I'm a full-stack engineer who works mostly on AI and fintech. I
+also invest in U.S. stocks, trade options, and I'm a China National Ski
+Instructor.
 
-My recent work sits at the intersection of software engineering and markets:
-options research tools, AI-assisted U.S. equity analysis, publishing automation,
-and product infrastructure for financial workflows. I care about systems that are
-useful in the real world: clear ownership, observable behavior, reliable delivery,
-and interfaces that make complex financial decisions easier to reason about.
+Most of my engineering work has been in finance: cross-border payments, payment
+gateways, and more recently AI tools for financial research. I've built web and
+mobile frontends, backend APIs, financial product flows, monitoring, and
+internal platforms, all running in production.
 
-Before building independently, I worked on cross-border financial products,
-payment infrastructure, and R&D management systems. That experience shaped how I
-think about product engineering: software should survive compliance, operations,
-regional rollout, and actual user pressure, not just look clean in a demo.
+These days I mostly build tools around the market: an options research tool, an
+AI workflow that drafts U.S. stock analysis, the scripts that publish it, and
+the product infrastructure underneath.
+
+Before going independent, I worked on cross-border financial products, payment
+systems, and an R&D management platform. The main thing I learned there: in
+finance, getting through compliance, operations, and rollout to new regions
+takes as much work as writing the feature itself.
 
 ## Experience
 
 ### Independent Projects
 
-Full-stack engineering practice around fintech products and AI-assisted finance
-workflows.
+Full-stack work on my own fintech and AI finance projects.
 
-- **Modules:** THETA options risk tooling, AI US Stock Analyst, publishing
-  automation, Hono/Prisma product stack, Python market-workflow scripts.
-- **Responsibilities:** designed financial product flows, built type-safe
-  frontend/backend contracts, maintained automation pipelines, and reviewed
-  cross-border payments, KYC/AML, settlement, and serverless architecture.
+- **Projects:** THETA (options risk tooling), AI US Stock Analyst, publishing
+  automation, a Hono/Prisma product stack, and Python scripts for market
+  workflows.
+- **What I do:** design the product flows, write the frontend and backend with
+  shared types, keep the automation pipelines running, and review how
+  cross-border payments, KYC/AML, settlement, and serverless setups work.
 
 ### [XTransfer](https://www.xtransfer.com/)
 
-Lead Software Developer for cross-border financial products.
+Lead Software Developer, cross-border financial products.
 
-- **Modules:** cross-border FX, funds, credit, account workflows, Mainland China
-  and Hong Kong site integration, shared business components, i18n scaffolding,
-  Sentry dashboards, and business anomaly reporting.
-- **Responsibilities:** led Web and React Native architecture for
-  compliance-sensitive financial flows; broke down requirements, wrote technical
-  designs, coordinated delivery with backend/product/operations, reviewed code,
-  integrated APIs, improved LCP/accessibility/monitoring, and mentored engineers
-  through architecture discussions and AI-assisted coding practices.
+- **Modules:** FX, funds, credit, and account flows; integration of the
+  Mainland China and Hong Kong sites; shared business components; i18n
+  scaffolding; Sentry dashboards and business anomaly reports.
+- **What I did:**
+  - Led the Web and React Native architecture for financial flows that had to
+    pass compliance review.
+  - Broke down requirements, wrote technical designs, and worked with backend,
+    product, and operations to ship them.
+  - Reviewed code, integrated APIs, and worked on LCP, accessibility, and
+    monitoring.
+  - Mentored engineers in architecture discussions and showed the team how I
+    use AI coding tools day to day.
 
 ### [Lalamove](https://www.lalamove.com/)
 
-Senior Software Developer for payment gateway and payment management systems.
+Senior Software Developer, payment gateway and payment management systems.
 
-- **Modules:** payment gateway, payment-channel integration, multi-region and
-  multi-currency payment services, payment management platform, monitoring SDK,
-  H5/NPM/SDK distribution, and universal cashier for PC, mobile, and
-  mini-program scenarios.
-- **Responsibilities:** extended Java/Spring Boot backend services; refactored
-  the legacy payment management frontend from Vue to React; established
-  repository, build, release, and deployment foundations; improved payment
-  observability and compliance-oriented operations; and reduced integration cost
-  through reusable cashier and SDK patterns.
+- **Modules:** payment gateway, payment channel integrations, payment services
+  across regions and currencies, the payment management platform, a monitoring
+  SDK, H5/NPM/SDK distribution, and a universal cashier for PC, mobile, and
+  mini-programs.
+- **What I did:**
+  - Extended Java/Spring Boot backend services.
+  - Rewrote the old payment management frontend from Vue to React.
+  - Set up the repository, build, release, and deployment process.
+  - Added monitoring to payment flows and tooling for compliance operations.
+  - Built a reusable cashier and SDK so other teams could integrate payments
+    with less work.
 
 ### [ONES](https://www.ones.com/)
 
-Software Developer for R&D management systems.
+Software Developer, R&D management systems.
 
-- **Modules:** KA customer customizations, backend APIs, data models, business
-  modules, and internal management tools.
-- **Responsibilities:** delivered Go backend features and front-end pages across
-  product, design, and operations workflows; balanced performance,
-  maintainability, and delivery schedules; and reduced manual operational work
-  through workflow tooling.
+- **Modules:** customizations for key-account (KA) customers, backend APIs, data
+  models, business modules, and internal management tools.
+- **What I did:**
+  - Built backend features in Go and the matching frontend pages, working with
+    product, design, and operations.
+  - Made trade-offs between performance, maintainability, and deadlines.
+  - Wrote internal tools that cut down manual operations work.
 
 ## Featured projects
 
-- **THETA** — options research and risk tooling with broker integration,
-  real-time greeks, event-risk views, and AI-assisted report summaries.
-- **react-ios-multiselect** — an open-source React component for iOS-style
-  multi-select interactions:
+- **THETA**: an options research and risk tool. It connects to a broker, shows
+  real-time Greeks and event risk, and uses AI to summarize reports.
+- **react-ios-multiselect**: an open-source React component for iOS-style
+  multi-select:
   [tonylawx/react-ios-multiselect](https://github.com/tonylawx/react-ios-multiselect).
-- **AI US Stock Analyst** — a market-calendar-aware workflow that generates U.S.
-  equity briefs, renders publishable HTML, and supports WeChat draft publishing.
-  Open-sourced as an AI-agent (Codex) skill:
+- **AI US Stock Analyst**: runs on U.S. trading days, writes equity briefs,
+  renders them as HTML, and can push them to WeChat drafts. Open-sourced as an
+  AI agent (Codex) skill:
   [tonylawx/us-stock-analyst-skill](https://github.com/tonylawx/us-stock-analyst-skill).
-- **Blog** — this bilingual Docusaurus site for software, markets, and notes from
-  building in public.
+- **Blog**: this site, in English and Chinese, where I write about software,
+  markets, and what I'm working on.
 
 See [Projects](/projects) for the full list.
 
@@ -116,21 +123,21 @@ See [Projects](/projects) for the full list.
 - **Language skills:** Cantonese, Mandarin, English
 - **Coaching:** China National Ski Instructor
 
-## What I Build Well
+## What I'm good at
 
-- **Financial product systems** — cross-border payments, FX, account workflows,
-  credit/funds products, payment gateway operations, and compliance-sensitive UI.
-- **Full-stack product delivery** — frontend architecture, backend APIs,
-  reusable business components, type-safe contracts, CI/CD, and production
-  operations.
-- **Monitoring and reliability** — Sentry dashboards, anomaly reporting,
-  operational checks, and clear feedback loops for business-critical flows.
-- **AI-assisted workflows** — LLM-backed research, report generation, automation
-  scripts, prompt playbooks, and human-reviewable publishing pipelines.
+- **Financial products:** cross-border payments, FX, account flows, credit and
+  funds products, payment gateway operations, and UI that has to meet
+  compliance rules.
+- **Full-stack delivery:** frontend architecture, backend APIs, shared business
+  components, typed API contracts, CI/CD, and running things in production.
+- **Monitoring:** Sentry dashboards, anomaly reports, and operational checks on
+  core business flows.
+- **AI workflows:** LLM-based research and report generation, automation
+  scripts, prompt playbooks, and publishing pipelines with a human review step.
 
 ## Education
 
-B.Eng. — Software Engineering
+B.Eng. in Software Engineering
 
 ## Contact
 
@@ -138,4 +145,4 @@ B.Eng. — Software Engineering
 - X: [@tonylawdotcc](https://x.com/tonylawdotcc)
 - Email: hello@tonylaw.cc
 
-Recruiters welcome — the best way to reach me is by email.
+If you're hiring, email is the best way to reach me.
